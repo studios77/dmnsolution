@@ -102,10 +102,11 @@ export const SITE_VERIFICATION = {
    */
   naver: '',
   /**
-   * dmns.co.kr 로 발급받은 코드를 넣으세요. DNS TXT 로 인증했다면 비워 둡니다.
-   * 메타태그와 DNS 를 함께 쓰면 중복이고 관리 지점만 늘어납니다.
+   * 구글 서치콘솔 URL 접두어 속성 `https://www.dmns.co.kr` 의 HTML 태그 인증 값
+   * (2026-12-13 등록). 지우면 재검증에서 소유권이 풀립니다.
+   * 메타태그와 DNS TXT 를 함께 쓰면 중복이고 관리 지점만 늘어납니다.
    */
-  google: '',
+  google: 'E2sxPHYI2RwL9CTPdnQJAClUn2UDFfUOI8s1H8v1rH8',
 } as const
 
 export type SalesIqConfig = {
