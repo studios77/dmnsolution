@@ -9,7 +9,19 @@ export const metadata: Metadata = serviceMetadata({
   slug: 'llm-security-audit',
   title: '생성형 AI / LLM 보안 감사 컨설팅 | 디엠엔솔루션',
   description: '생성형 AI 도입 기업을 위한 프롬프트 인젝션 방어, 데이터 유출 방지 및 LLM 보안 거버넌스 점검 서비스입니다.',
-  keywords: ['LLM 보안', '프롬프트 인젝션', '데이터 유출 방지', '생성형 AI 거버넌스'],
+  keywords: [
+    'LLM 보안',
+    'LLM 보안 진단',
+    '생성형 AI 보안',
+    'ChatGPT 보안',
+    '챗GPT 보안',
+    'AI 보안 컨설팅',
+    '프롬프트 인젝션',
+    '데이터 유출 방지',
+    '생성형 AI 거버넌스',
+    'AI 거버넌스',
+    'AI 기본법 대응',
+  ],
 })
 
 export default function Page() {
