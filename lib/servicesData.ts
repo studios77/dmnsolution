@@ -694,9 +694,11 @@ export type ServiceSlug = (typeof SERVICE_SLUGS)[number]
  * 않고 검색엔진에도 내보내지 않습니다 — 메뉴·홈·사이트맵(xml·페이지)·관련 서비스
  * 에서 빠지고, 상세 페이지에는 noindex 가 붙습니다.
  *
- * 2026-10: DMN Guard · NGFW. 다시 팔려면 여기서 빼고 Nav 메뉴에 항목을 되살리세요.
+ * 2026-10-05 ~ 2026-12-13: DMN Guard · NGFW 를 내렸다가 다시 판매합니다(지금은 비어 있음).
+ * 서비스를 내릴 때는 여기에 넣고, Nav 메뉴 항목도 따로 빼고, 상세 페이지에
+ * `robots: { index: false, follow: false }` 를 거세요.
  */
-export const UNLISTED_SLUGS: readonly ServiceSlug[] = ['dmn-guard']
+export const UNLISTED_SLUGS: readonly ServiceSlug[] = []
 
 export function isListedService(slug: string): boolean {
   return !(UNLISTED_SLUGS as readonly string[]).includes(slug)

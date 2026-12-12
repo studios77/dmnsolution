@@ -42,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: serviceCanonicalUrl(slug),
       lastModified: getServiceBySlug(slug)?.updated ?? CONTENT_LAST_MODIFIED,
       changeFrequency: 'monthly' as const,
-      priority: slug === 'aidc' || slug === 'ai-security' ? 0.95 : 0.85,
+      priority: slug === 'aidc' || slug === 'dmn-guard' || slug === 'ai-security' ? 0.95 : 0.85,
     })),
   ]
   return entries
