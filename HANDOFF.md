@@ -3,7 +3,7 @@
 작업 이력은 `DEVELOPMENT.md` 의 일일 기록에, 코드 규칙은 `CLAUDE.md` 에 있습니다.
 이 문서는 **지금 사이트가 어떤 상태이고, 다음에 무엇을 해야 하는가** 만 다룹니다.
 
-최종 갱신: 2026-12-13 (DMN Guard 재판매 — 1-0 참고)
+최종 갱신: 2026-12-13 (검색엔진 재수집 IndexNow — 1-00 참고 / DMN Guard 재판매 — 1-0 참고)
 
 ---
 
@@ -27,6 +27,18 @@
 | 대표·긴급 전화 | `0505-299-7623` (문의 페이지 긴급 기술 지원 포함 전 사이트 동일) |
 | AI 코로케이션 가격 | 공개 가격 없음 — **전력 용량·장비 수량별 견적** (1-1 참고) |
 | 콘텐츠 기준일 | `CONTENT_LAST_MODIFIED = '2026-10-13'` |
+
+---
+
+## 1-00. 검색엔진 재수집 — IndexNow (2026-12-13, `eea327f`)
+
+- 키 파일 `public/cc928f0100ff662a0b6ed7b12ec4b7bf.txt` 를 추가했습니다. **지우면 IndexNow 요청이 거부됩니다**
+- 2026-12-13 사이트맵 21개 URL 을 네이버(200)·Bing(202)에 제출했습니다
+- 다시 보낼 때: `https://searchadvisor.naver.com/indexnow`, `https://www.bing.com/indexnow` 에
+  `{ host: 'www.dmns.co.kr', key, keyLocation: 'https://www.dmns.co.kr/<key>.txt', urlList: [...] }` JSON 을 POST
+- 구글은 IndexNow 를 지원하지 않습니다 — 서치콘솔 URL 검사 → 색인 생성 요청을 사람이 직접
+- 홈 제목·설명, `/services/aidc/` 는 **그대로**입니다(AI 코로케이션 1위 유지)
+- **주의 — 자매 사이트 lunarflux.ai 도 홈 제목 맨 앞이 'AI 코로케이션'** 이고, `/services/aidc/` 설명이 이 사이트와 거의 같습니다. 순위가 떨어지면 먼저 lunarflux 쪽 중복을 확인하세요
 
 ---
 
